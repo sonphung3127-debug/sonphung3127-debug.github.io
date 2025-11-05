@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khoa CNTT – Đại học Đại Nam</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin:0;
+      padding:0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background-color: #ff6600;
+      color: white;
+      padding: 15px 20px;
+    }
+    header h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    nav ul.menu {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav ul.menu li {
+      position: relative;
+    }
+    nav ul.menu a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      display: block;
+    }
+    nav ul.menu li:hover > a {
+      background-color: #ff8533;
+      border-radius: 4px;
+    }
+    .submenu {
+      list-style: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: #ff8533;
+      display: none;
+      min-width: 150px;
+      border-radius: 4px;
+    }
+    .submenu li a {
+      padding: 8px 12px;
+    }
+    nav ul.menu li:hover .submenu {
+      display: block;
+    }
+
+    main section {
+      padding: 20px;
+      display: none;
+    }
+    main section:target {
+      display: block;
+    }
+    main section:first-child {
+      display: block;
+    }
+
+    .banner img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background-color: #ff6600;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 20px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 15px;
+    }
+    table, th, td {
+      border:1px solid #ccc;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border:1px solid #ccc;
+      border-radius:6px;
+      padding:10px;
+      width: calc(33% - 20px);
+    }
+    .card img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 500px;
+    }
+    form input, form textarea {
+      padding:8px;
+      border:1px solid #ccc;
+      border-radius:4px;
+    }
+    form button {
+      padding:10px;
+      background-color:#ff6600;
+      color:white;
+      border:none;
+      border-radius:4px;
+      cursor:pointer;
+    }
+    form button:hover {
+      background-color:#ff8533;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>KHOA CNTT – ĐẠI HỌC ĐẠI NAM</h1>
+  <nav>
+    <ul class="menu">
+      <li><a href="#trang-chu">Trang chủ</a></li>
+      <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <li><a href="#">Đào tạo ▾</a>
+        <ul class="submenu">
+          <li><a href="#">Đại học</a></li>
+          <li><a href="#">Thạc sĩ</a></li>
+          <li><a href="#">Ngắn hạn</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Sinh viên ▾</a>
+        <ul class="submenu">
+          <li><a href="#">CLB Sinh viên</a></li>
+          <li><a href="#">Học bổng</a></li>
+          <li><a href="#">Việc làm</a></li>
+        </ul>
+      </li>
+      <li><a href="#tin-tuc">Tin tức</a></li>
+      <li><a href="#lien-he">Liên hệ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- TRANG CHỦ -->
+  <section id="trang-chu">
+    <div class="banner">
+      <img src="z7183005520314_54ac209c551e059f5b94c78d3a039f7f.jpg" alt="Banner Khoa CNTT">
+    </div>
+    <h2>Chào mừng đến với Khoa CNTT – Đại học Đại Nam</h2>
+    <p>Khoa CNTT là một trong những khoa mũi nhọn, đào tạo nhân lực chất lượng cao trong lĩnh vực CNTT.</p>
+  </section>
+
+  <!-- GIỚI THIỆU -->
+  <section id="gioi-thieu">
+    <div class="banner">
+      <img src="fpt.jpg" alt="Banner Khoa CNTT">
+    </div>
+    <h2>Giới thiệu Khoa CNTT</h2>
+    <p>Khoa CNTT – Đại học Đại Nam đào tạo kỹ sư CNTT có trình độ chuyên môn vững vàng, kỹ năng nghề nghiệp thành thạo và tư duy sáng tạo.</p>
+    <h3>Các ngành đào tạo</h3>
+    <ul>
+      <li>Công nghệ phần mềm</li>
+      <li>Trí tuệ nhân tạo</li>
+      <li>An ninh mạng</li>
+    </ul>
+    <h3>Đội ngũ giảng viên</h3>
+    <table>
+      <tr><th>STT</th><th>Họ tên</th><th>Học vị</th></tr>
+      <tr><td>1</td><td>Trần Đăng Công</td><td>Tiến sĩ</td></tr>
+      <tr><td>2</td><td>Đậu Hải Phong</td><td>Tiến sĩ</td></tr>
+      <tr><td>3</td><td>Lê Văn Phong</td><td>Thạc sĩ</td></tr>
+    </table>
+  </section>
+
+  <!-- TIN TỨC -->
+  <section id="tin-tuc">
+    <h2>Tin tức mới nhất</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="z7028828462925_2d027b01f9e25c881de760f3ac6ab6f0_1758509120.a2bb0cd0.jpg" alt="Tin 1">
+        <h3>Đại học Đại Nam đưa lớp học đảo ngược vào đào tạo CNTT</h3>
+        <p>Mô hình lớp học đảo ngược giúp sinh viên chủ động tìm hiểu kiến thức trước ở nhà, thảo luận và thực hành cùng giảng viên.</p>
+      </div>
+      <div class="card">
+        <img src="dai-nam-11_1.jpg" alt="Tin 2">
+        <h3>5 ngành “quyền lực” làm chủ công nghệ số – Gen Z kiếm lương cao</h3>
+        <p>Những ngành gắn liền với công nghệ mở ra cơ hội việc làm rộng lớn và mức thu nhập đáng mơ ước.</p>
+      </div>
+      <div class="card">
+        <img src="z6902775126268_be220d18c934625db0b18c15148651b2_1755071296.6ffeee08.jpg" alt="Tin 3">
+        <h3>Hơn 70% sinh viên CNTT DNU có việc làm từ khi chưa tốt nghiệp</h3>
+        <p>Sinh viên CNTT được giới thiệu thực tập tại các công ty đối tác như FPT, VNPT, Viettel.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIÊN HỆ -->
+  <section id="lien-he">
+    <h2>Liên hệ Khoa CNTT</h2>
+    <form>
+      <label>Họ và tên:</label>
+      <input type="text" name="name" required>
+      <label>Email:</label>
+      <input type="email" name="email" required>
+      <label>Chủ đề:</label>
+      <input type="text" name="subject">
+      <label>Nội dung:</label>
+      <textarea name="message" rows="5"></textarea>
+      <button type="submit">Gửi</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Khoa CNTT – Đại học Đại Nam | <a href="mailto:cntt@dainam.edu.vn">cntt@dainam.edu.vn</a></p>
+</footer>
+
+</body>
+</html>
